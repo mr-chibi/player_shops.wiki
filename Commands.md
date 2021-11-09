@@ -1,3 +1,10 @@
+<h2>Mr_Chibi's Admin Shop Commands:</h2>
+<ul>
+<li><b>/team join ps_admin @s</b> - Enables Admin Shops Commands!</li>
+<li><b>/trigger adminps_create</b> - Creates infinite Shop that sells items.</li>
+<li><b>/trigger adminps_remove</b> - Removes Admin Shop.</li>
+</ul>
+
 <h2>Mr_Chibi's Player Shop Commands:</h2>
 <ul>
 <li><b>/trigger ps_help</b> - Displays a list of commands.</li>
