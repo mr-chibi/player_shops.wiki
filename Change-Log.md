@@ -28,6 +28,7 @@ April 16th - May 4th, 2023</p>
 <li>Right clicking "Chest" will toggle shopping GUI in chat & player's can toggle different pages to shop in and type in buy command when ready to purchase.</li>
 <li>When <b>Guest's</b> visit another players shop and [buy] items <b>payments stay stored in chest!</b></li>
 <li>When purchasing everything is linked to player's UUID</li>
+<li>Wrote a generator separate from datapack to update trading / counting system. To provide easy updating for future updates.</li>
 </ul>
 
 ***
