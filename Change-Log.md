@@ -14,10 +14,10 @@ April 16th - May 4th, 2023</p>
 ##  New Commands
 > Since it's a revision why not add a bunch new fancy commands!
 <ul>
-<li>/trigger ps_buy set [amount] </li>
+<li>/trigger ps_buy set [amount]</li>
 <li>/trigger ps_edit</li>
 <li>/trigger ps_lock</li>
-<li>/trigger ps_unlock </li>
+<li>/trigger ps_unlock</li>
 </ul>
 
 
@@ -28,12 +28,13 @@ December 8th, 2020</p>
 
 * First time, releasing shops datapack as a "villager" and "chest" GUI method.
 ##  Creating a bunch commands such as,
-> /trigger ps_help
-<br> /trigger ps_create
-<br> /trigger ps_remove
-<br> /trigger ps_icon
-<br> /trigger ps_job set [job number]
-<br> /trigger ps_type set [number]
-<br> /trigger ps_buy_0 set [Amount]
-<br> /trigger ps_buy_1 set [Amount]
-<br> /trigger ps_buy_2 set [Amount]
+> Past Version of datapack commands when first, created.
+<li>/trigger ps_help</li>
+<li>/trigger ps_create</li>
+<li>/trigger ps_remove</li>
+<li>/trigger ps_icon</li>
+<li>/trigger ps_job set [job number]</li>
+<li>/trigger ps_type set [number]</li>
+<li>/trigger ps_buy_0 set [Amount]</li>
+<li>/trigger ps_buy_1 set [Amount]</li>
+<li>/trigger ps_buy_2 set [Amount]</li>
