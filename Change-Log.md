@@ -20,6 +20,15 @@ April 16th - May 4th, 2023</p>
 <li>/trigger ps_unlock</li>
 </ul>
 
+##  Technical Changes
+> Features that were highly requested from past added to remastered version!
+<ul>
+<li><b>No, Longer require a villager</b> to interact with trading.</li>
+<li><b>No, Longer require "2" Chests</b>! Payments are stored into chests NBT data.</li>
+<li>Right clicking "Chest" will toggle shopping GUI in chat & player's can toggle different pages to shop in and type in buy command when ready to purchase.</li>
+<li>When <b>Guest's</b> visit another players shop and [buy] items <b>payments stay stored in chest!</b></li>
+<li>When purchasing everything is linked to player's UUID</li>
+</ul>
 
 ***
 
