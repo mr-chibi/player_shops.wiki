@@ -1,4 +1,39 @@
-<p><b>Player Shop's V2 Remastered</b><br />
+<p><b>Player Shop's V2 Remastered Changelog v2.1</b><br />
+May 6th, 2023</p>
+
+* Todays change long provides new commands, more technical changes, and bug fixes!
+##  Admin Commands,
+> To enable "<b>administrator mode</b>" server operator must toggle following command: <b>/team join ps_admin [username]</b>
+<p> Example, below is a list of <b>Admin Commands</b>:</p>
+<ul>
+<li><b>/trigger ps_unlimited</b> - Admin selects a "page" from players shop and makes <b>sell item unlimited</b>!</li>
+<li><b>/trigger ps_limited</b> - Admin selects a "page" from players shop and makes <b>sell item limited back way was originally</b>!</li>
+<li><b>/trigger ps_unlock</b> - Allows Admins to override other players shops closing them.</li>
+<li><b>/trigger ps_lock</b> - Allows Admins to override other players shops opening them.</li>
+<li><b>/trigger ps_remove</b> - Allows Admins to override other players shops and remove them.</li>
+<li><b>ps_sell_remainer_1-9</b> - Just keeps track of the orginals items count when reverted back normal with command, "ps_limited".</li>
+</ul>
+
+##  Technical Changes
+> Polishing stages, Final Features, & Bug Fixes:
+<ul>
+<li>Removed extra commands from previous versions and condensed them into 1 command line!</li>
+<li>Added some new admin commands such as, <b>"ps_unlimited"</b>, <b>"ps_limited"</b>, <b>"ps_sell_remainer_1-9"</b></li>
+<li>Shops can now sell items, with <b>"NBT"</b> data. For example, "<b>Renamed Items</b>", "<b>Shulker boxes full of items", "<b>Enchantment Books</b>, etc.</li>
+</ul>
+
+##  Bug Fixes
+> Most requested bugs from previous versions & bug tracker by user submitted have been patched and fully removed!
+<ul>
+<li><b>NBT</b> Items / Duplication have been removed and patched.</li>
+<li><b>Bedrock breaking</b> Since everything now a single chest! Breaking bedrock can no, longer happen!</li>
+<li><b>Item Payments</b> Are now saved inside the chest and players can collect when do the following command: <b>/trigger ps_unlock</b></li>
+<li><b>Trading</b> Can now be done more than once since it's chat related GUI!</li>
+</ul>
+
+***
+
+<p><b>Player Shop's V2 Remastered Changelog v2.0</b><br />
 April 16th - May 4th, 2023</p>
 
 * Remastering entire Datapack into a better revision from commands, bug fixes, and customization feats.
