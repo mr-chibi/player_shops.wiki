@@ -19,7 +19,7 @@ May 6th, 2023</p>
 <ul>
 <li>Removed extra commands from previous versions and condensed them into 1 command line!</li>
 <li>Added some new admin commands such as, <b>"ps_unlimited"</b>, <b>"ps_limited"</b>, <b>"ps_sell_remainer_1-9"</b></li>
-<li>Shops can now sell items, with <b>"NBT"</b> data. For example, "<b>Renamed Items</b>", "<b>Shulker boxes full of items", "<b>Enchantment Books</b>, etc.</li>
+<li>Shops can now sell items, with <b>"NBT"</b> data. For example, "<b>Renamed Items</b>", "<b>Shulker boxes full of items", "<b>Enchantment Books</b>", etc.</li>
 </ul>
 
 ##  Bug Fixes
