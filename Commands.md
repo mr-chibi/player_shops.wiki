@@ -1,5 +1,6 @@
 ##  Admin Commands
-> To enable "<b>administrator mode</b>" server operator must toggle following command: <b>/team join ps_admin [username]</b>
+> To enable "<b>administrator mode</b>" server operator must toggle following command: <b>/team join ps_admin [username]</b><br>
+> To disable "<b>administrator mode</b>" server operator must toggle following command: <b>/team leave [username]</b>
 <p> Example, below is a list of <b>Admin Commands</b>:</p>
 <ul>
 <li><b>/trigger ps_unlimited</b> - Admin selects a "page" from players shop and makes <b>sell item unlimited</b>!</li>
