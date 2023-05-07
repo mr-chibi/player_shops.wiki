@@ -22,6 +22,7 @@ May 6th, 2023</p>
 <li>Shops can now sell items, with <b>"NBT"</b> data. For example, "<b>Renamed Items</b>", "<b>Shulker boxes full of items", "<b>Enchantment Books</b>", etc.</li>
 <li><b>Nbt Items</b> such as "shulkers", "potions", "renamed items", and "Enchantments" display in chat.</li>
 <li><b>Nbt Items</b> such as shulker boxes can display if they're filled or not.</li>
+<li>Updated the <b>/trigger ps_help</b> Command. Admin commands will only display on page <b>3</b> If you're chest shop admin.</li>
 </ul>
 
 ##  Bug Fixes
