@@ -24,7 +24,9 @@
 <ul>
 <li><b>/trigger ps_help</b> - Displays a list of player shop commands.</li>
 <li><b>/trigger ps_create</b> - Creates a shop linked to players UUID.</li>
+</ul>
 
 > Commands <b>"Shop Guests"</b> can use while in 0-2 block distance.
+<ul>
 <li><b>/trigger ps_buy set [amount]</b> - Allows player buy in amounts.</li>
 </ul>
