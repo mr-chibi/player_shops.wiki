@@ -15,6 +15,11 @@
 </ul>
 
 <h2>Selling & Buying Slots:</h2>
+<p>Example, Below: <br>
+<b>[Buying Slot]</b> (Place "1" Item/Block)<br>
+<b>[Selling Slot]</b> (Can hold "1-64" Blocks/Items)<br>
+<b>[Payment Slot]</b> (Empty by default where user payments end up)<br>
+</p>
 <ul>
 <li>First, rows are for <b>Buying</b> Item only place <b>1</b> Item into that slot!</li>
 <li>Second, rows are for <b>Selling</b> Items only place <b>0-64</b> Items into that slot!</li>
