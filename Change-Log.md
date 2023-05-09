@@ -3,15 +3,6 @@ May 8th, 2023</p>
 
 * Finished Developing the revision player shop ready for player use!
 
-##  Bug Fixes
-> Most requested bugs from previous versions & bug tracker by user submitted have been patched and fully removed!
-<ul>
-<li><b>NBT</b> Items / Duplication have been removed and patched.</li>
-<li><b>Bedrock breaking</b> Since everything now a single chest! Breaking bedrock can no, longer happen!</li>
-<li><b>Item Payments</b> Are now saved inside the chest and players can collect when do the following command: <b>/trigger ps_unlock</b></li>
-<li><b>Trading</b> Can now be done more than once since it's chat related GUI!</li>
-</ul>
-
 ***
 
 <p><b>Player Shop's V2 Remastered Changelog v2.1</b><br />
