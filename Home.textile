@@ -14,6 +14,13 @@
 <li>Shops are linked to Player's UUID & Shops UUID only the shop owner can remove them.</li>
 </ul>
 
+<h2>Selling & Buying Slots:</h2>
+<ul>
+<li>First, rows are for <b>Buying</b> Item only place <b>1</b> Item into that slot!</li>
+<li>Second, rows are for <b>Selling</b> Items only place <b>0-64</b> Items into that slot!</li>
+<li>Third, rows are for <b>Payments From Players</b> Where shop owners collect there goods.</li>
+</ul>
+
 <h2>How it works:</h2>
 <ul>
 <li>Step 1: <b>/trigger ps_create</b></li>
