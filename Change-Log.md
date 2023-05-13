@@ -1,3 +1,21 @@
+<p><b>Player Shop's V2 Release V1.1</b><br />
+Saturday, May 13th, 2023</p>
+
+##  Technical Changes
+> Small Tweaks and changes
+<ul>
+<li><b>Shop Distance</b> - Added more distance for shop owners if there's not another shop near by for survival mode.</li>
+</ul>
+
+##  Bug Fixes
+> Current version V1.0 bug fixes patched in V1.1
+<ul>
+<li><b>Commands</b> - When "1" player was near shop only "1" player could trigger a command.</li>
+<li><b>Teleportation Bug</b> - When a guest tries enter a closed shop they were teleported somewhere far into the world.</li>
+</ul>
+
+***
+
 <p><b>Player Shop's V2 Release V1.0</b><br />
 May 8th, 2023</p>
 
