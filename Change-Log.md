@@ -11,7 +11,9 @@ Saturday, May 13th, 2023</p>
 > Current version V1.0 bug fixes patched in V1.1
 <ul>
 <li><b>Commands</b> - When "1" player was near shop only "1" player could trigger a command.</li>
+<li><b>Commands menu</b> - Did some small changes in background making it better.</li>
 <li><b>Teleportation Bug</b> - When a guest tries enter a closed shop they were teleported somewhere far into the world.</li>
+<li><b>Paper/Spigot Servers</b> - When a player teleports away from shop it will place them back into survival mode.</li>
 </ul>
 
 ***
