@@ -1,6 +1,12 @@
 <p><b>Player Shop's V2 Release V1.1</b><br />
 Saturday, May 13th, 2023</p>
 
+## Credit To Bug Testing Players
+<p>I would like to also credit players that helped with bug reports!<br>
+Thank you, "<b>fluffykitty99</b>", & "<b>oldmantimer</b>"!
+
+<br>You've been added to datapacks description for bug testing. :)</p>
+
 ##  Technical Changes
 > Small Tweaks and changes
 <ul>
