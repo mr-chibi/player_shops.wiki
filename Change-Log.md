@@ -10,6 +10,7 @@ Saturday, May 28th, 2023</p>
 <li><b>Player's Shop Name Hanging Sign</b> - Displays player's name on hanging sign.</li>
 <li><b>Floor Entity Spam</b> - Removes any Entities from shop having issues with floor entities example, seeing "minecraft:paper" unpickable.</li>
 <li><b>[Right Click] Sign Purchases</b> - Player, right clicks chests selects page [1-9] and right clicks sign once to do a 1x purchase or you can do via command: <b>/trigger ps_buy set [amount]</b></li>
+<li>Updated block/item list to support 1.20 blocks and items.</li>
 </ul>
 
 ***
