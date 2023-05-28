@@ -1,9 +1,12 @@
 <p><b>Player Shop's V2 Release V1.2</b><br />
 Saturday, May 28th, 2023</p>
 
+<p>Small changes to datapack changes for upcoming 1.20 update in June 7th.</p>
+
 ##  Technical Changes
 > Quality of life changes and updating code 1.20
 <ul>
+<li>Updated datapack version, <b>15</b></li>
 <li><b>Player's Shop Name Hanging Sign</b> - Displays player's name on hanging sign.</li>
 <li><b>Floor Entity Spam</b> - Removes any Entities from shop having issues with floor entities example, seeing "minecraft:paper" unpickable.</li>
 <li><b>[Right Click] Sign Purchases</b> - Player, right clicks chests selects page [1-9] and right clicks sign once to do a 1x purchase or you can do via command: <b>/trigger ps_buy set [amount]</b></li>
