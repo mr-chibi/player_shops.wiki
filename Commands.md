@@ -5,6 +5,7 @@
 ##  Shop Admin Commands:
 <p> Example, below is a list of <b>Admin Commands</b>:</p>
 <ul>
+<li><b>/trigger mcs_particles</b> - By default is <b>Disabled</b> when toggled by admin will enable it, but when toggled after enabled it will disabled.</li>
 <li><b>/trigger mcs_unlimited</b> - Allows shop to sell items <b>unlimited</b>!</li>
 <li><b>/trigger mcs_limited</b> - Reverts items back to original counts and no, longer <b>unlimited</b></li>
 <li><b>/trigger mcs_open</b> - Forces players shop open.</li>
